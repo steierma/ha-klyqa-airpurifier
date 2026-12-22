@@ -1,0 +1,13 @@
+{
+  "domain": "klyqa_airpurifier",
+  "name": "Klyqa Air Purifier (KL-AP50)",
+  "codeowners": ["@steierma"],
+  "config_flow": true,
+  "documentation": "https://github.com/steierma/ha-klyqa-airpurifier",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/steierma/ha-klyqa-airpurifier/issues",
+  "loggers": ["custom_components.klyqa_airpurifier"],
+  "requirements": [],
+  "version": "0.2.0"
+}

@@ -1,0 +1,116 @@
+{
+  "entity": {
+    "fan": {
+      "air_purifier": {
+        "default": "mdi:air-purifier"
+      }
+    },
+    "light": {
+      "ambient_light": {
+        "default": "mdi:led-strip-variant"
+      },
+      "panel_light": {
+        "default": "mdi:television-ambient-light"
+      }
+    },
+    "select": {
+      "run_mode": {
+        "default": "mdi:tune-variant",
+        "state": {
+          "manual": "mdi:fan",
+          "auto": "mdi:auto-fix",
+          "sleep": "mdi:weather-night",
+          "pet": "mdi:paw"
+        }
+      },
+      "fan_level": {
+        "default": "mdi:fan-speed-1",
+        "state": {
+          "low": "mdi:fan-speed-1",
+          "medium": "mdi:fan-speed-2",
+          "high": "mdi:fan-speed-3"
+        }
+      }
+    },
+    "number": {
+      "pet_duration": {
+        "default": "mdi:timer-outline"
+      },
+      "sleep_brightness": {
+        "default": "mdi:brightness-4"
+      }
+    },
+    "switch": {
+      "ionizer": {
+        "default": "mdi:creation"
+      },
+      "aqi_light": {
+        "default": "mdi:circle-slice-8"
+      },
+      "child_lock": {
+        "default": "mdi:lock"
+      },
+      "key_tone": {
+        "default": "mdi:volume-high"
+      },
+      "boot_mode": {
+        "default": "mdi:power-settings"
+      }
+    },
+    "sensor": {
+      "pm25": {
+        "default": "mdi:blur"
+      },
+      "aqi_grade": {
+        "default": "mdi:air-filter"
+      },
+      "air_volume": {
+        "default": "mdi:weather-windy"
+      },
+      "filter_status": {
+        "default": "mdi:air-filter"
+      },
+      "filter_remaining_percent": {
+        "default": "mdi:air-filter"
+      },
+      "filter_remaining_hours": {
+        "default": "mdi:clock-outline"
+      },
+      "filter_total_hours": {
+        "default": "mdi:clock-check-outline"
+      },
+      "pet_remaining_time": {
+        "default": "mdi:paw-outline"
+      },
+      "total_runtime": {
+        "default": "mdi:counter"
+      },
+      "wifi_rssi": {
+        "default": "mdi:wifi"
+      },
+      "errors": {
+        "default": "mdi:alert-circle-outline"
+      },
+      "product_id": {
+        "default": "mdi:identifier"
+      }
+    },
+    "binary_sensor": {
+      "connected": {
+        "default": "mdi:cloud-check-outline"
+      },
+      "filter_removed": {
+        "default": "mdi:air-filter"
+      },
+      "filter_problem": {
+        "default": "mdi:alert-outline"
+      },
+      "tilt": {
+        "default": "mdi:angle-acute"
+      },
+      "ionizer_active": {
+        "default": "mdi:creation"
+      }
+    }
+  }
+}

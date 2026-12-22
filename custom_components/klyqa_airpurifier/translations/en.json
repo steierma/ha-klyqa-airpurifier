@@ -1,0 +1,180 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect Klyqa Air Purifier",
+        "description": "Sign in with your Klyqa account to connect your KL-AP50 air purifier.",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "local_host": "Local IP address (optional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Klyqa account",
+        "description": "Please enter the current password for {email}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Klyqa cloud",
+      "invalid_auth": "Invalid email or password",
+      "no_devices": "No Klyqa air purifier found in this account",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This Klyqa account is already configured",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Klyqa Air Purifier options",
+        "data": {
+          "scan_interval": "Polling interval",
+          "local_host": "Local IP address (optional)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "fan": {
+      "air_purifier": {
+        "name": "Air Purifier",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "manual": "Manual",
+              "auto": "Auto",
+              "sleep": "Sleep",
+              "pet": "Pet"
+            }
+          }
+        }
+      }
+    },
+    "light": {
+      "ambient_light": {
+        "name": "RGB Ring Light"
+      },
+      "panel_light": {
+        "name": "Panel Light"
+      }
+    },
+    "select": {
+      "run_mode": {
+        "name": "Operating Mode",
+        "state": {
+          "manual": "Manual",
+          "auto": "Auto",
+          "sleep": "Sleep",
+          "pet": "Pet"
+        }
+      },
+      "fan_level": {
+        "name": "Fan Level",
+        "state": {
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      }
+    },
+    "number": {
+      "pet_duration": {
+        "name": "Pet mode duration"
+      },
+      "sleep_brightness": {
+        "name": "Sleep mode brightness"
+      }
+    },
+    "switch": {
+      "ionizer": {
+        "name": "Ionizer"
+      },
+      "aqi_light": {
+        "name": "AQI light ring"
+      },
+      "child_lock": {
+        "name": "Child lock"
+      },
+      "key_tone": {
+        "name": "Key tone"
+      },
+      "boot_mode": {
+        "name": "Auto-resume on power loss"
+      }
+    },
+    "sensor": {
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "aqi_grade": {
+        "name": "Air quality",
+        "state": {
+          "excellent": "Excellent",
+          "good": "Good",
+          "slightly_polluted": "Slightly polluted",
+          "heavily_polluted": "Heavily polluted"
+        }
+      },
+      "air_volume": {
+        "name": "Air volume"
+      },
+      "filter_status": {
+        "name": "Filter status",
+        "state": {
+          "ok": "OK",
+          "replace_soon": "Replace soon",
+          "replace_now": "Replace now",
+          "removed": "Filter removed",
+          "unrecognized_rfid": "Filter RFID unrecognized"
+        }
+      },
+      "filter_remaining_percent": {
+        "name": "Filter remaining"
+      },
+      "filter_remaining_hours": {
+        "name": "Filter remaining hours"
+      },
+      "filter_total_hours": {
+        "name": "Filter total hours"
+      },
+      "pet_remaining_time": {
+        "name": "Pet mode remaining time"
+      },
+      "total_runtime": {
+        "name": "Total runtime"
+      },
+      "wifi_rssi": {
+        "name": "Wi-Fi signal"
+      },
+      "errors": {
+        "name": "Device errors"
+      },
+      "product_id": {
+        "name": "Product ID"
+      }
+    },
+    "binary_sensor": {
+      "connected": {
+        "name": "Cloud connection"
+      },
+      "filter_removed": {
+        "name": "Filter removed"
+      },
+      "filter_problem": {
+        "name": "Filter warning"
+      },
+      "tilt": {
+        "name": "Tilt alarm"
+      },
+      "ionizer_active": {
+        "name": "Ionizer active"
+      }
+    }
+  }
+}

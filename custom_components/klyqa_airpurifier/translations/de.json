@@ -1,0 +1,180 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Klyqa Luftreiniger verbinden",
+        "description": "Melde dich mit deinem Klyqa-Konto an, um deinen KL-AP50 Luftreiniger einzubinden.",
+        "data": {
+          "email": "E-Mail",
+          "password": "Passwort",
+          "local_host": "Lokale IP-Adresse (optional)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Klyqa-Konto erneut anmelden",
+        "description": "Bitte gib das aktuelle Passwort für {email} ein.",
+        "data": {
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Verbindung zur Klyqa-Cloud fehlgeschlagen",
+      "invalid_auth": "E-Mail oder Passwort ungültig",
+      "no_devices": "Kein Klyqa-Luftreiniger in diesem Konto gefunden",
+      "unknown": "Unerwarteter Fehler"
+    },
+    "abort": {
+      "already_configured": "Dieses Klyqa-Konto ist bereits eingerichtet",
+      "reauth_successful": "Erneute Anmeldung erfolgreich"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Klyqa Luftreiniger Einstellungen",
+        "data": {
+          "scan_interval": "Abfrageintervall",
+          "local_host": "Lokale IP-Adresse (optional)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "fan": {
+      "air_purifier": {
+        "name": "Luftreiniger",
+        "state_attributes": {
+          "preset_mode": {
+            "state": {
+              "manual": "Manuell",
+              "auto": "Auto",
+              "sleep": "Nacht",
+              "pet": "Haustier"
+            }
+          }
+        }
+      }
+    },
+    "light": {
+      "ambient_light": {
+        "name": "RGB-Ringlicht"
+      },
+      "panel_light": {
+        "name": "Bedienfeld-Licht"
+      }
+    },
+    "select": {
+      "run_mode": {
+        "name": "Betriebsmodus",
+        "state": {
+          "manual": "Manuell",
+          "auto": "Auto",
+          "sleep": "Nacht",
+          "pet": "Haustier"
+        }
+      },
+      "fan_level": {
+        "name": "Lüfterstufe",
+        "state": {
+          "low": "Niedrig",
+          "medium": "Mittel",
+          "high": "Hoch"
+        }
+      }
+    },
+    "number": {
+      "pet_duration": {
+        "name": "Haustier-Modus Dauer"
+      },
+      "sleep_brightness": {
+        "name": "Nachtmodus Helligkeit"
+      }
+    },
+    "switch": {
+      "ionizer": {
+        "name": "Ionisator"
+      },
+      "aqi_light": {
+        "name": "AQI-Lichtring"
+      },
+      "child_lock": {
+        "name": "Kindersicherung"
+      },
+      "key_tone": {
+        "name": "Tastenton"
+      },
+      "boot_mode": {
+        "name": "Neustart nach Stromausfall"
+      }
+    },
+    "sensor": {
+      "pm25": {
+        "name": "PM2.5"
+      },
+      "aqi_grade": {
+        "name": "Luftqualität",
+        "state": {
+          "excellent": "Ausgezeichnet",
+          "good": "Gut",
+          "slightly_polluted": "Leicht belastet",
+          "heavily_polluted": "Stark belastet"
+        }
+      },
+      "air_volume": {
+        "name": "Luftvolumen"
+      },
+      "filter_status": {
+        "name": "Filter-Status",
+        "state": {
+          "ok": "OK",
+          "replace_soon": "Bald wechseln",
+          "replace_now": "Jetzt wechseln",
+          "removed": "Filter entnommen",
+          "unrecognized_rfid": "Filter-RFID nicht erkannt"
+        }
+      },
+      "filter_remaining_percent": {
+        "name": "Filter Restlaufzeit (%)"
+      },
+      "filter_remaining_hours": {
+        "name": "Filter Reststunden"
+      },
+      "filter_total_hours": {
+        "name": "Filter Gesamtstunden"
+      },
+      "pet_remaining_time": {
+        "name": "Haustier-Modus Restzeit"
+      },
+      "total_runtime": {
+        "name": "Gesamtlaufzeit"
+      },
+      "wifi_rssi": {
+        "name": "WLAN-Signalstärke"
+      },
+      "errors": {
+        "name": "Gerätefehler"
+      },
+      "product_id": {
+        "name": "Produkt-ID"
+      }
+    },
+    "binary_sensor": {
+      "connected": {
+        "name": "Cloud-Verbindung"
+      },
+      "filter_removed": {
+        "name": "Filter entfernt"
+      },
+      "filter_problem": {
+        "name": "Filter-Warnung"
+      },
+      "tilt": {
+        "name": "Kipp-Alarm"
+      },
+      "ionizer_active": {
+        "name": "Ionisator aktiv"
+      }
+    }
+  }
+}

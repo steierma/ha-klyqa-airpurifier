@@ -8,6 +8,10 @@ Unofficial Home Assistant custom integration for the **Klyqa KL-AP50** air purif
 
 - **Klyqa KL-AP50** (`@klyqa.cleaning.airpurifier1`)
 
+## Screenshots
+
+![Klyqa Air Purifier (KL-AP50) device page in Home Assistant](https://raw.githubusercontent.com/steierma/ha-klyqa-airpurifier/main/docs/device-overview.png)
+
 ## Requirements
 
 - Home Assistant **2024.12.0** or newer

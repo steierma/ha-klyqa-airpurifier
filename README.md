@@ -10,7 +10,13 @@ Unofficial Home Assistant custom integration for the **Klyqa KL-AP50** air purif
 
 ## Screenshots
 
-![Klyqa Air Purifier (KL-AP50) device page in Home Assistant](https://raw.githubusercontent.com/steierma/ha-klyqa-airpurifier/main/docs/device-overview.png)
+| Controls | Sensors & Configuration |
+| :---: | :---: |
+| ![Controls](https://raw.githubusercontent.com/steierma/ha-klyqa-airpurifier/main/docs/controls.png) | ![Sensors & Configuration](https://raw.githubusercontent.com/steierma/ha-klyqa-airpurifier/main/docs/sensors-config.png) |
+
+| Diagnostics | Device Info |
+| :---: | :---: |
+| ![Diagnostics](https://raw.githubusercontent.com/steierma/ha-klyqa-airpurifier/main/docs/diagnostics.png) | ![Device Info](https://raw.githubusercontent.com/steierma/ha-klyqa-airpurifier/main/docs/device-info.png) |
 
 ## Requirements
 

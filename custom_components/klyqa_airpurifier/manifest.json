@@ -9,5 +9,5 @@
   "issue_tracker": "https://github.com/steierma/ha-klyqa-airpurifier/issues",
   "loggers": ["custom_components.klyqa_airpurifier"],
   "requirements": [],
-  "version": "0.2.0"
+  "version": "0.2.1"
 }

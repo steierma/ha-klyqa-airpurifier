@@ -1,6 +1,8 @@
 # Klyqa Air Purifier (KL-AP50) for Home Assistant
 
-Unofficial Home Assistant custom integration for the **Klyqa KL-AP50** air purifier (`@klyqa.cleaning.airpurifier1`), compatible with [HACS](https://hacs.xyz/).
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=steierma&repository=ha-klyqa-airpurifier&category=integration)
+
+Unofficial Home Assistant custom integration for the **Klyqa KL-AP50** air purifier (*Klyqa Luftreiniger*, Qconnex cloud API, `@klyqa.cleaning.airpurifier1`), compatible with [HACS](https://hacs.xyz/).
 
 > **Disclaimer:** This is an independent community integration and is not affiliated with, endorsed by, or supported by Klyqa.
 

@@ -22,21 +22,17 @@ Unofficial Home Assistant custom integration for the **Klyqa KL-AP50** air purif
 
 ## Requirements
 
-- Home Assistant **2024.12.0** or newer
+- Home Assistant **2026.7.0** or newer
 - A Klyqa account with your KL-AP50 air purifier paired
 
 ## Installation
 
-### HACS (Custom Repository)
+### HACS (Recommended)
 
-1. Open **HACS** in Home Assistant.
-2. Open the menu in the top right and select **Custom repositories**.
-3. Add the repository URL:
-   ```text
-   https://github.com/steierma/ha-klyqa-airpurifier
-   ```
-4. Select category **Integration** and click **Add**.
-5. Search for **Klyqa Air Purifier (KL-AP50)**, install it, and restart Home Assistant.
+1. Click the **Open in HACS** badge at the top of this README, or open **HACS** in Home Assistant.
+2. Search for **Klyqa Air Purifier (KL-AP50)**.
+3. Click **Download**.
+4. Restart Home Assistant.
 
 ### Manual Installation
 
